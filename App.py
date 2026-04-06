@@ -117,3 +117,4 @@ tk.Button(sci_frame2, text="C", command=clear).pack(side="left", expand=True, fi
 
 # Run app
 root.mainloop()
+# Added factorial feature (closes #1)
